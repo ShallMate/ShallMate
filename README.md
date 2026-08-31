@@ -9,13 +9,6 @@ I'm a PhD student at Shanghai Jiao Tong University, specializing in Applied Cryp
 - 📫 How to reach me: gw_ling@sjtu.edu.cn
 - ⚡ Fun fact: I love playing football and watching football matches.
 
-## 📚 Education
-
-
-- 🏫 **PhD Student in Cyberspace Security**, Shanghai Jiao Tong University 
-- 🏫 **Visiting PhD Student in Cyberspace Security**, Nanyang Technological University
-- 🏫 **Bachelor of Engineering in Software Engineering**, Chongqing University of Posts and Telecommunications
-
 ## 🛠️ Technologies & Tools
 
 - Programming Languages: C++, Golang, Python
